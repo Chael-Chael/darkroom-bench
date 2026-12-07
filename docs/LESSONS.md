@@ -18,3 +18,9 @@
 - **Terminal-Bench agents only have a terminal**: the darktable MCP was used only in the pilot. Tasks use `render.py` + `darktable-cli`.
 - **Separate verifier**: tests/Dockerfile must COPY into /tests and `mkdir -p` every artifact's parent directory (lint rule separate-verifier). The verifier needs its own copy of the RAWs; `scripts/sync.py` makes it.
 - **Bash heredoc**: in an unquoted heredoc, a backslash at the end of a line joins the lines. This broke the Dockerfile line continuations; use a quoted heredoc or an editor.
+
+## 2026-12-07 Building the task images
+
+- **The AppImage is not self-contained**: on `python:3.12-slim-bookworm`, darktable-cli failed with `libX11.so.6: not found`. The AppImage expects X11, xcb, wayland, fontconfig/freetype/harfbuzz/fribidi, drm/gbm, asound, expat and libusb from the host. Both Dockerfiles install them with apt, unpinned (lint rule apt-pinning). To find every missing library at once, run `ldd` over every `.so` under `/opt/darktable/usr` with darktable's `LD_LIBRARY_PATH` and grep `not found`.
+- **`--version` proves little**: it does not load the pipeline. Check a real render; on CPU, two renders of the same look were byte-identical.
+- **Docker Desktop auto-update kills builds**: an update quit the engine mid-build (`failed to receive status: rpc error ... EOF`). Look for `POST /app/quit` in `%LOCALAPPDATA%\Docker\log\host\com.docker.backend.exe.log`. Turn off automatic updates before long builds or calibration runs.
