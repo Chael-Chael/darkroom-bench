@@ -1,0 +1,12 @@
+# Pilot outputs and local data that never go into git
+runs/
+raw/
+gallery/
+*.arw
+*.cr2
+*.rw2
+*.nef
+__pycache__/
+.venv/
+.pytest_cache/
+*.pyc

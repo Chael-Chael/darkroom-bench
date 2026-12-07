@@ -1,0 +1,5 @@
+[
+  {"operation": "exposure", "params": {"exposure": 3.0}},
+  {"operation": "sigmoid", "params": {"middle_grey_contrast": 1.25, "display_black_target": 2.0, "contrast_skewness": 0.35}},
+  {"operation": "colorbalancergb", "params": {"shadows_Y": 0.15, "shadows_C": 0.05, "shadows_H": 200, "highlights_C": 0.025, "highlights_H": 195, "midtones_C": 0.025, "midtones_H": 30, "saturation_midtones": 0.1, "chroma_highlights": -0.3, "chroma_midtones": 0.15, "vibrance": 0.2, "brilliance_midtones": 0.1, "contrast": -0.05}}
+]

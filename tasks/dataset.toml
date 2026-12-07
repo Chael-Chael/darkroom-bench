@@ -1,0 +1,16 @@
+# Harbor dataset manifest for Darkroom Bench
+# Add tasks using: harbor add darkroom-bench/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "darkroom-bench/darkroom-bench"
+description = "Darkroom Bench measures whether agents can match a photographic color grade with darktable from a terminal."
+keywords = ["color-grading", "darktable", "photography"]
+
+[[dataset.authors]]
+name = "ChenYu Zhu"
+email = "zhu_chenyu@foxmail.com"
+
+[metadata.harbor.lint]
+rules = ["../scripts/lint/rules"]
+extend-select = ["unpinned-image"]

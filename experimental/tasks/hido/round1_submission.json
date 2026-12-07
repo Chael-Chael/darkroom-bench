@@ -1,0 +1,6 @@
+[
+  {"operation": "exposure", "params": {"exposure": -0.65, "black": 0.0}},
+  {"operation": "colorbalancergb", "params": {"shadows_C": 0.03, "shadows_H": 72, "shadows_Y": -0.1, "midtones_C": 0.035, "midtones_H": 80, "highlights_C": 0.15, "highlights_H": 86, "highlights_Y": 0.22, "chroma_highlights": 0.35, "saturation_highlights": 0.2, "vibrance": 0.15, "contrast": 0.35}},
+  {"operation": "vignette", "params": {}},
+  {"operation": "grain", "params": {}}
+]

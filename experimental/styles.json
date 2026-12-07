@@ -1,0 +1,16 @@
+[
+ {"id": "leiter", "photographer": "Saul Leiter", "work": "Red Umbrella, c.1958", "look": "Streets seen through fogged glass, snow and rain; large dark areas with small spots of red or yellow."},
+ {"id": "eggleston", "photographer": "William Eggleston", "work": "Untitled (The Red Ceiling), 1973", "look": "Dense dye-transfer color; ordinary objects rendered like paintings."},
+ {"id": "herzog", "photographer": "Fred Herzog", "work": "Man with Bandage, 1968", "look": "Kodachrome street scenes of the 1950s-60s, neon and signs."},
+ {"id": "haas", "photographer": "Ernst Haas", "work": "Route 66, Albuquerque, 1969", "look": "Color as the subject; slow shutter and reflections."},
+ {"id": "meyerowitz", "photographer": "Joel Meyerowitz", "work": "Porch, Provincetown, 1977", "look": "Soft Cape Cod seaside light, large format."},
+ {"id": "shore", "photographer": "Stephen Shore", "work": "Beverly Blvd & La Brea Ave, Los Angeles, 1975", "look": "Calm, clear 1970s American roadside."},
+ {"id": "webb", "photographer": "Alex Webb", "work": "Magnum archive image", "look": "Hard tropical light, complex frames, large pure-black shadows."},
+ {"id": "gruyaert", "photographer": "Harry Gruyaert", "work": "Representative work (Artsy)", "look": "The frame as blocks of color; Morocco, Belgium."},
+ {"id": "hido", "photographer": "Todd Hido", "work": "Untitled #1862, House Hunting", "look": "Lone suburban houses at night, haze, light from windows."},
+ {"id": "crewdson", "photographer": "Gregory Crewdson", "work": "Untitled (Ophelia), 2001", "look": "Small-town dusk lit like a film still."},
+ {"id": "kawauchi", "photographer": "Rinko Kawauchi", "work": "Untitled, Utatane, 2001", "look": "Overexposed and soft, like remembered light."},
+ {"id": "hamada", "photographer": "Hideaki Hamada", "work": "Image from the photographer's site", "look": "Medium-format film of family and daily life; warm and airy."},
+ {"id": "liamwong", "photographer": "Liam Wong", "work": "TO:KY:OO", "look": "Tokyo night neon, like a cyberpunk game screenshot."},
+ {"id": "parr", "photographer": "Martin Parr", "work": "The Last Resort, New Brighton, 1983-85", "look": "Flash-lit English beach; garish and funny."}
+]

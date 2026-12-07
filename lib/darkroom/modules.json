@@ -1,0 +1,1223 @@
+{
+ "darktable": "release-5.6.2",
+ "modules": {
+  "exposure": {
+   "version": 7,
+   "size": 28,
+   "fields": [
+    {
+     "name": "mode",
+     "type": "enum",
+     "offset": 0,
+     "default": 0,
+     "values": [
+      {
+       "name": "EXPOSURE_MODE_MANUAL",
+       "value": 0
+      },
+      {
+       "name": "EXPOSURE_MODE_DEFLICKER",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "black",
+     "type": "float",
+     "offset": 4,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "exposure",
+     "type": "float",
+     "offset": 8,
+     "min": -18.0,
+     "max": 18.0,
+     "default": 0.0
+    },
+    {
+     "name": "deflicker_percentile",
+     "type": "float",
+     "offset": 12,
+     "min": 0.0,
+     "max": 100.0,
+     "default": 50.0
+    },
+    {
+     "name": "deflicker_target_level",
+     "type": "float",
+     "offset": 16,
+     "min": -18.0,
+     "max": 18.0,
+     "default": -4.0
+    },
+    {
+     "name": "compensate_exposure_bias",
+     "type": "bool",
+     "offset": 20,
+     "default": false
+    },
+    {
+     "name": "compensate_hilite_pres",
+     "type": "bool",
+     "offset": 24,
+     "default": true
+    }
+   ]
+  },
+  "colorbalancergb": {
+   "version": 5,
+   "size": 132,
+   "fields": [
+    {
+     "name": "shadows_Y",
+     "type": "float",
+     "offset": 0,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "shadows_C",
+     "type": "float",
+     "offset": 4,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "shadows_H",
+     "type": "float",
+     "offset": 8,
+     "min": 0.0,
+     "max": 360.0,
+     "default": 0.0
+    },
+    {
+     "name": "midtones_Y",
+     "type": "float",
+     "offset": 12,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "midtones_C",
+     "type": "float",
+     "offset": 16,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "midtones_H",
+     "type": "float",
+     "offset": 20,
+     "min": 0.0,
+     "max": 360.0,
+     "default": 0.0
+    },
+    {
+     "name": "highlights_Y",
+     "type": "float",
+     "offset": 24,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "highlights_C",
+     "type": "float",
+     "offset": 28,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "highlights_H",
+     "type": "float",
+     "offset": 32,
+     "min": 0.0,
+     "max": 360.0,
+     "default": 0.0
+    },
+    {
+     "name": "global_Y",
+     "type": "float",
+     "offset": 36,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "global_C",
+     "type": "float",
+     "offset": 40,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "global_H",
+     "type": "float",
+     "offset": 44,
+     "min": 0.0,
+     "max": 360.0,
+     "default": 0.0
+    },
+    {
+     "name": "shadows_weight",
+     "type": "float",
+     "offset": 48,
+     "min": 0.0,
+     "max": 3.0,
+     "default": 1.0
+    },
+    {
+     "name": "white_fulcrum",
+     "type": "float",
+     "offset": 52,
+     "min": -16.0,
+     "max": 16.0,
+     "default": 0.0
+    },
+    {
+     "name": "highlights_weight",
+     "type": "float",
+     "offset": 56,
+     "min": 0.0,
+     "max": 3.0,
+     "default": 1.0
+    },
+    {
+     "name": "chroma_shadows",
+     "type": "float",
+     "offset": 60,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "chroma_highlights",
+     "type": "float",
+     "offset": 64,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "chroma_global",
+     "type": "float",
+     "offset": 68,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "chroma_midtones",
+     "type": "float",
+     "offset": 72,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "saturation_global",
+     "type": "float",
+     "offset": 76,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "saturation_highlights",
+     "type": "float",
+     "offset": 80,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "saturation_midtones",
+     "type": "float",
+     "offset": 84,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "saturation_shadows",
+     "type": "float",
+     "offset": 88,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_angle",
+     "type": "float",
+     "offset": 92,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "brilliance_global",
+     "type": "float",
+     "offset": 96,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "brilliance_highlights",
+     "type": "float",
+     "offset": 100,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "brilliance_midtones",
+     "type": "float",
+     "offset": 104,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "brilliance_shadows",
+     "type": "float",
+     "offset": 108,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "mask_grey_fulcrum",
+     "type": "float",
+     "offset": 112,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.18449999392032623
+    },
+    {
+     "name": "vibrance",
+     "type": "float",
+     "offset": 116,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "grey_fulcrum",
+     "type": "float",
+     "offset": 120,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.18449999392032623
+    },
+    {
+     "name": "contrast",
+     "type": "float",
+     "offset": 124,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "saturation_formula",
+     "type": "enum",
+     "offset": 128,
+     "default": 1,
+     "values": [
+      {
+       "name": "DT_COLORBALANCE_SATURATION_JZAZBZ",
+       "value": 0
+      },
+      {
+       "name": "DT_COLORBALANCE_SATURATION_DTUCS",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  "colorequal": {
+   "version": 4,
+   "size": 128,
+   "fields": [
+    {
+     "name": "threshold",
+     "type": "float",
+     "offset": 0,
+     "min": 0.0,
+     "max": 0.30000001192092896,
+     "default": 0.10000000149011612
+    },
+    {
+     "name": "smoothing_hue",
+     "type": "float",
+     "offset": 4,
+     "min": 0.05000000074505806,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "contrast",
+     "type": "float",
+     "offset": 8,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "white_level",
+     "type": "float",
+     "offset": 12,
+     "min": -2.0,
+     "max": 16.0,
+     "default": 1.0
+    },
+    {
+     "name": "chroma_size",
+     "type": "float",
+     "offset": 16,
+     "min": 1.0,
+     "max": 10.0,
+     "default": 1.5
+    },
+    {
+     "name": "param_size",
+     "type": "float",
+     "offset": 20,
+     "min": 1.0,
+     "max": 128.0,
+     "default": 1.0
+    },
+    {
+     "name": "use_filter",
+     "type": "bool",
+     "offset": 24,
+     "default": true
+    },
+    {
+     "name": "sat_red",
+     "type": "float",
+     "offset": 28,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_orange",
+     "type": "float",
+     "offset": 32,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_yellow",
+     "type": "float",
+     "offset": 36,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_green",
+     "type": "float",
+     "offset": 40,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_cyan",
+     "type": "float",
+     "offset": 44,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_blue",
+     "type": "float",
+     "offset": 48,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_lavender",
+     "type": "float",
+     "offset": 52,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "sat_magenta",
+     "type": "float",
+     "offset": 56,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "hue_red",
+     "type": "float",
+     "offset": 60,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_orange",
+     "type": "float",
+     "offset": 64,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_yellow",
+     "type": "float",
+     "offset": 68,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_green",
+     "type": "float",
+     "offset": 72,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_cyan",
+     "type": "float",
+     "offset": 76,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_blue",
+     "type": "float",
+     "offset": 80,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_lavender",
+     "type": "float",
+     "offset": 84,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "hue_magenta",
+     "type": "float",
+     "offset": 88,
+     "min": -180.0,
+     "max": 180.0,
+     "default": 0.0
+    },
+    {
+     "name": "bright_red",
+     "type": "float",
+     "offset": 92,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_orange",
+     "type": "float",
+     "offset": 96,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_yellow",
+     "type": "float",
+     "offset": 100,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_green",
+     "type": "float",
+     "offset": 104,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_cyan",
+     "type": "float",
+     "offset": 108,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_blue",
+     "type": "float",
+     "offset": 112,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_lavender",
+     "type": "float",
+     "offset": 116,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "bright_magenta",
+     "type": "float",
+     "offset": 120,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "hue_shift",
+     "type": "float",
+     "offset": 124,
+     "min": -23.0,
+     "max": 23.0,
+     "default": 0.0
+    }
+   ]
+  },
+  "sigmoid": {
+   "version": 3,
+   "size": 56,
+   "fields": [
+    {
+     "name": "middle_grey_contrast",
+     "type": "float",
+     "offset": 0,
+     "min": 0.10000000149011612,
+     "max": 10.0,
+     "default": 1.5
+    },
+    {
+     "name": "contrast_skewness",
+     "type": "float",
+     "offset": 4,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "display_white_target",
+     "type": "float",
+     "offset": 8,
+     "min": 20.0,
+     "max": 1600.0,
+     "default": 100.0
+    },
+    {
+     "name": "display_black_target",
+     "type": "float",
+     "offset": 12,
+     "min": 0.0,
+     "max": 15.0,
+     "default": 0.015200000256299973
+    },
+    {
+     "name": "color_processing",
+     "type": "enum",
+     "offset": 16,
+     "default": 0,
+     "values": [
+      {
+       "name": "DT_SIGMOID_METHOD_PER_CHANNEL",
+       "value": 0
+      },
+      {
+       "name": "DT_SIGMOID_METHOD_RGB_RATIO",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "hue_preservation",
+     "type": "float",
+     "offset": 20,
+     "min": 0.0,
+     "max": 100.0,
+     "default": 100.0
+    },
+    {
+     "name": "red_inset",
+     "type": "float",
+     "offset": 24,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "red_rotation",
+     "type": "float",
+     "offset": 28,
+     "min": -0.4000000059604645,
+     "max": 0.4000000059604645,
+     "default": 0.0
+    },
+    {
+     "name": "green_inset",
+     "type": "float",
+     "offset": 32,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "green_rotation",
+     "type": "float",
+     "offset": 36,
+     "min": -0.4000000059604645,
+     "max": 0.4000000059604645,
+     "default": 0.0
+    },
+    {
+     "name": "blue_inset",
+     "type": "float",
+     "offset": 40,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "blue_rotation",
+     "type": "float",
+     "offset": 44,
+     "min": -0.4000000059604645,
+     "max": 0.4000000059604645,
+     "default": 0.0
+    },
+    {
+     "name": "purity",
+     "type": "float",
+     "offset": 48,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "base_primaries",
+     "type": "enum",
+     "offset": 52,
+     "default": 0,
+     "values": [
+      {
+       "name": "DT_SIGMOID_WORK_PROFILE",
+       "value": 0
+      },
+      {
+       "name": "DT_SIGMOID_REC2020",
+       "value": 1
+      },
+      {
+       "name": "DT_SIGMOID_DISPLAY_P3",
+       "value": 2
+      },
+      {
+       "name": "DT_SIGMOID_ADOBE_RGB",
+       "value": 3
+      },
+      {
+       "name": "DT_SIGMOID_SRGB",
+       "value": 4
+      }
+     ]
+    }
+   ]
+  },
+  "agx": {
+   "version": 7,
+   "size": 144,
+   "fields": [
+    {
+     "name": "look_lift",
+     "type": "float",
+     "offset": 0,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "look_slope",
+     "type": "float",
+     "offset": 4,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.0
+    },
+    {
+     "name": "look_brightness",
+     "type": "float",
+     "offset": 8,
+     "min": 0.0,
+     "max": 100.0,
+     "default": 1.0
+    },
+    {
+     "name": "look_saturation",
+     "type": "float",
+     "offset": 12,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.0
+    },
+    {
+     "name": "look_original_hue_mix_ratio",
+     "type": "float",
+     "offset": 16,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.6000000238418579
+    },
+    {
+     "name": "range_black_relative_ev",
+     "type": "float",
+     "offset": 20,
+     "min": -20.0,
+     "max": -0.10000000149011612,
+     "default": -10.0
+    },
+    {
+     "name": "range_white_relative_ev",
+     "type": "float",
+     "offset": 24,
+     "min": 0.10000000149011612,
+     "max": 20.0,
+     "default": 6.5
+    },
+    {
+     "name": "dynamic_range_scaling",
+     "type": "float",
+     "offset": 28,
+     "min": -0.5,
+     "max": 2.0,
+     "default": 0.10000000149011612
+    },
+    {
+     "name": "curve_pivot_x",
+     "type": "float",
+     "offset": 32,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.6060606241226196
+    },
+    {
+     "name": "curve_pivot_y_linear_output",
+     "type": "float",
+     "offset": 36,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.18000000715255737
+    },
+    {
+     "name": "curve_contrast_around_pivot",
+     "type": "float",
+     "offset": 40,
+     "min": 0.10000000149011612,
+     "max": 10.0,
+     "default": 3.0
+    },
+    {
+     "name": "curve_linear_ratio_below_pivot",
+     "type": "float",
+     "offset": 44,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "curve_linear_ratio_above_pivot",
+     "type": "float",
+     "offset": 48,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "curve_toe_power",
+     "type": "float",
+     "offset": 52,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.5
+    },
+    {
+     "name": "curve_shoulder_power",
+     "type": "float",
+     "offset": 56,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 3.299999952316284
+    },
+    {
+     "name": "curve_gamma",
+     "type": "float",
+     "offset": 60,
+     "min": 0.009999999776482582,
+     "max": 100.0,
+     "default": 2.200000047683716
+    },
+    {
+     "name": "auto_gamma",
+     "type": "bool",
+     "offset": 64,
+     "default": false
+    },
+    {
+     "name": "curve_target_display_black_ratio",
+     "type": "float",
+     "offset": 68,
+     "min": 0.0,
+     "max": 0.15000000596046448,
+     "default": 0.0
+    },
+    {
+     "name": "curve_target_display_white_ratio",
+     "type": "float",
+     "offset": 72,
+     "min": 0.20000000298023224,
+     "max": 1.0,
+     "default": 1.0
+    },
+    {
+     "name": "base_primaries",
+     "type": "enum",
+     "offset": 76,
+     "default": 2,
+     "values": [
+      {
+       "name": "DT_AGX_EXPORT_PROFILE",
+       "value": 0
+      },
+      {
+       "name": "DT_AGX_WORK_PROFILE",
+       "value": 1
+      },
+      {
+       "name": "DT_AGX_REC2020",
+       "value": 2
+      },
+      {
+       "name": "DT_AGX_DISPLAY_P3",
+       "value": 3
+      },
+      {
+       "name": "DT_AGX_ADOBE_RGB",
+       "value": 4
+      },
+      {
+       "name": "DT_AGX_SRGB",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "name": "disable_primaries_adjustments",
+     "type": "bool",
+     "offset": 80,
+     "default": false
+    },
+    {
+     "name": "red_inset",
+     "type": "float",
+     "offset": 84,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "red_rotation",
+     "type": "float",
+     "offset": 88,
+     "min": -0.5235999822616577,
+     "max": 0.5235999822616577,
+     "default": 0.0
+    },
+    {
+     "name": "green_inset",
+     "type": "float",
+     "offset": 92,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "green_rotation",
+     "type": "float",
+     "offset": 96,
+     "min": -0.5235999822616577,
+     "max": 0.5235999822616577,
+     "default": 0.0
+    },
+    {
+     "name": "blue_inset",
+     "type": "float",
+     "offset": 100,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "blue_rotation",
+     "type": "float",
+     "offset": 104,
+     "min": -0.5235999822616577,
+     "max": 0.5235999822616577,
+     "default": 0.0
+    },
+    {
+     "name": "master_outset_ratio",
+     "type": "float",
+     "offset": 108,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "master_unrotation_ratio",
+     "type": "float",
+     "offset": 112,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "red_outset",
+     "type": "float",
+     "offset": 116,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "red_unrotation",
+     "type": "float",
+     "offset": 120,
+     "min": -0.5235999822616577,
+     "max": 0.5235999822616577,
+     "default": 0.0
+    },
+    {
+     "name": "green_outset",
+     "type": "float",
+     "offset": 124,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "green_unrotation",
+     "type": "float",
+     "offset": 128,
+     "min": -0.5235999822616577,
+     "max": 0.5235999822616577,
+     "default": 0.0
+    },
+    {
+     "name": "blue_outset",
+     "type": "float",
+     "offset": 132,
+     "min": 0.0,
+     "max": 0.9900000095367432,
+     "default": 0.0
+    },
+    {
+     "name": "blue_unrotation",
+     "type": "float",
+     "offset": 136,
+     "min": -0.5235999822616577,
+     "max": 0.5235999822616577,
+     "default": 0.0
+    },
+    {
+     "name": "completely_reverse_primaries",
+     "type": "bool",
+     "offset": 140,
+     "default": false
+    }
+   ]
+  },
+  "vignette": {
+   "version": 4,
+   "size": 44,
+   "fields": [
+    {
+     "name": "scale",
+     "type": "float",
+     "offset": 0,
+     "min": 0.0,
+     "max": 200.0,
+     "default": 80.0
+    },
+    {
+     "name": "falloff_scale",
+     "type": "float",
+     "offset": 4,
+     "min": 0.0,
+     "max": 200.0,
+     "default": 50.0
+    },
+    {
+     "name": "brightness",
+     "type": "float",
+     "offset": 8,
+     "min": -1.0,
+     "max": 1.0,
+     "default": -0.5
+    },
+    {
+     "name": "saturation",
+     "type": "float",
+     "offset": 12,
+     "min": -1.0,
+     "max": 1.0,
+     "default": -0.5
+    },
+    {
+     "name": "x",
+     "type": "float",
+     "offset": 16,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "y",
+     "type": "float",
+     "offset": 20,
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    {
+     "name": "autoratio",
+     "type": "bool",
+     "offset": 24,
+     "default": false
+    },
+    {
+     "name": "whratio",
+     "type": "float",
+     "offset": 28,
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0
+    },
+    {
+     "name": "shape",
+     "type": "float",
+     "offset": 32,
+     "min": 0.0,
+     "max": 5.0,
+     "default": 1.0
+    },
+    {
+     "name": "dithering",
+     "type": "enum",
+     "offset": 36,
+     "default": 0,
+     "values": [
+      {
+       "name": "DITHER_OFF",
+       "value": 0
+      },
+      {
+       "name": "DITHER_8BIT",
+       "value": 1
+      },
+      {
+       "name": "DITHER_16BIT",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "name": "unbound",
+     "type": "bool",
+     "offset": 40,
+     "default": true
+    }
+   ]
+  },
+  "grain": {
+   "version": 2,
+   "size": 16,
+   "fields": [
+    {
+     "name": "channel",
+     "type": "enum",
+     "offset": 0,
+     "default": 2,
+     "values": [
+      {
+       "name": "DT_GRAIN_CHANNEL_HUE",
+       "value": 0
+      },
+      {
+       "name": "DT_GRAIN_CHANNEL_SATURATION",
+       "value": 1
+      },
+      {
+       "name": "DT_GRAIN_CHANNEL_LIGHTNESS",
+       "value": 2
+      },
+      {
+       "name": "DT_GRAIN_CHANNEL_RGB",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "scale",
+     "type": "float",
+     "offset": 4,
+     "min": 0.0938086286187172,
+     "max": 30.018762588500977,
+     "default": 7.504690647125244
+    },
+    {
+     "name": "strength",
+     "type": "float",
+     "offset": 8,
+     "min": 0.0,
+     "max": 100.0,
+     "default": 25.0
+    },
+    {
+     "name": "midtones_bias",
+     "type": "float",
+     "offset": 12,
+     "min": 0.0,
+     "max": 100.0,
+     "default": 100.0
+    }
+   ]
+  }
+ }
+}

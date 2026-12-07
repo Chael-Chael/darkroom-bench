@@ -1,0 +1,34 @@
+name: lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:  # Never pull_request_target.
+
+permissions:
+  contents: read
+
+jobs:
+  harbor-lint:
+    name: harbor lint (Terminal-Bench rules)
+    # Harbor's action lints a pull request's tasks, as Terminal-Bench runs it.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: harbor-framework/actions/lint@cae06f2d3dac0a2049bbca0d01a7fc6b99100e9a # v0
+        with:
+          tasks: tasks/*
+          dataset: tasks/dataset.toml
+          harbor-package: git+https://github.com/harbor-framework/harbor@d7addb13bc671c4352ad3b5f8406ade09f302aeb
+
+  shared-code:
+    name: shared code in sync, unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: python scripts/sync.py --check
+      - run: pip install numpy==2.2.5 Pillow==11.2.1 pytest==9.1.1
+      - run: python -m pytest -q lib/darkroom/tests

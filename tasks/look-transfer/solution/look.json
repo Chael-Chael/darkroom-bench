@@ -1,0 +1,10 @@
+{"stack": [
+  {"operation": "exposure", "params": {"exposure": 0.35}},
+  {"operation": "colorbalancergb", "params": {
+    "shadows_H": 205, "shadows_C": 0.14, "shadows_Y": -0.04,
+    "highlights_H": 55, "highlights_C": 0.10,
+    "contrast": 0.18, "vibrance": 0.12, "saturation_global": -0.08}},
+  {"operation": "colorequal", "params": {"sat_green": 0.6, "hue_green": 25, "bright_green": 0.85, "sat_orange": 1.15}},
+  {"operation": "sigmoid", "params": {"middle_grey_contrast": 1.9}},
+  {"operation": "vignette", "params": {"brightness": -0.25, "saturation": -0.1}}
+]}
