@@ -2,7 +2,7 @@
 
 Can an agent match a photographic color grade from a terminal?
 
-Each task gives the agent RAW photos, a graded reference and [darktable](https://www.darktable.org/) 5.6.2. The agent writes the grade as readable JSON; a separate verifier renders it and measures the color difference (CIEDE2000) against a hidden ground truth.
+Each task gives the agent RAW photos, a graded reference and [darktable](https://www.darktable.org/), built from a fixed commit of master (5.7.0+2556, `e577330ea3`). The agent writes the grade as readable JSON; a separate verifier renders it and measures the color difference (CIEDE2000) against a hidden ground truth.
 
 Tasks use the [Harbor](https://docs.harborframework.com/) task format and follow the [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) contribution rules, so a task can move to Terminal-Bench by changing one line (`[task] name`).
 
@@ -36,7 +36,7 @@ tasks/          Harbor tasks; each one builds on its own
 lib/darkroom/   shared code, the only place to edit it
   render.py     look.json -> XMP -> darktable-cli -> PNG
   pack.py       readable params <-> darktable's binary params
-  modules.json  struct layouts for darktable 5.6.2 (scripts/dump_modules.py)
+  modules.json  struct layouts for the pinned darktable commit (scripts/dump_modules.py)
   metrics.py    CIEDE2000, tonal-zone means
 scripts/
   sync.py       copies lib/ into each task; --check in CI
@@ -58,7 +58,7 @@ harbor run -p tasks/look-transfer -a claude-code -m anthropic/claude-opus-5-5
 ## Status
 
 - [x] `pack.py` matches darktable's own encoder byte for byte (`lib/darkroom/tests`).
-- [x] Build the task images; check that `darktable-cli` from the AppImage runs headless.
+- [x] Build the task images; check that `darktable-cli` (built from source) runs headless.
 - [x] Check that two renders of the same look are identical on CPU.
 - [ ] Add the RAW files for look-transfer (CC0 or CC BY, under 30 MB each).
 - [ ] Calibrate the ΔE00 thresholds: oracle 5/5, nop fails.

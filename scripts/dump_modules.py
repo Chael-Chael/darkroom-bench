@@ -1,11 +1,13 @@
 """Regenerate lib/darkroom/modules.json from a darktable build's own introspection.
 
-Usage: python scripts/dump_modules.py <path to darktable-mcp> --tag release-5.6.2
+Usage: python scripts/dump_modules.py <path to darktable-mcp> --tag <git ref>
 
-darktable-mcp (nightly builds only) reports each module's struct layout:
-field order, types, offsets, ranges and defaults. The task images pin a stable
-release, which has no darktable-mcp. So the script reads the same structs from
-the pinned tag's source on GitHub and checks them against the dump:
+darktable-mcp reports each module's struct layout: field order, types, offsets,
+ranges and defaults. The task images build darktable from a fixed commit
+(DARKTABLE_COMMIT in the task Dockerfiles, now e577330ea3); use the
+darktable-mcp from that same build and pass the commit as --tag. The script
+reads the same structs from that ref's source on GitHub and checks them against
+the dump:
 
 - same module version: the field names must match exactly;
 - older version: its fields must be a leading part of the newer struct, and the

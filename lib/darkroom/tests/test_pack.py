@@ -1,8 +1,7 @@
 """pack.py must produce the same bytes as darktable's own encoder.
 
-The expected blobs come from darktable-mcp `encode_params` (darktable 5.7 nightly).
-modules.json describes darktable 5.6.2, whose sigmoid struct (v3) lacks the last
-field of the nightly's v4, so the sigmoid blobs are cut to their first 56 bytes.
+The expected blobs come from darktable-mcp `encode_params`, built from the same
+commit the task images build (modules.json "darktable").
 """
 import sys
 from pathlib import Path
@@ -15,7 +14,7 @@ from pack import LookError, MODULES, pack, unpack  # noqa: E402
 DEFAULTS = {
     "exposure": "00000000000000000000000000004842000080c00000000001000000",
     "grain": "020000006d26f0400000c8410000c842",
-    "sigmoid": "0000c03f000000000000c8426c09793c000000000000c842000000000000000000000000000000000000000000000000000000000000000001000000"[:112],
+    "sigmoid": "0000c03f000000000000c8426c09793c000000000000c842000000000000000000000000000000000000000000000000000000000000000001000000",
 }
 CASES = [
     ("colorbalancergb",
@@ -27,7 +26,7 @@ CASES = [
     ("sigmoid",
      {"middle_grey_contrast": 2.1, "color_processing": 1, "base_primaries": "DT_SIGMOID_REC2020",
      },
-     "66660640000000000000c8426c09793c010000000000c842000000000000000000000000000000000000000000000000000000000100000000000000"[:112]),
+     "66660640000000000000c8426c09793c010000000000c842000000000000000000000000000000000000000000000000000000000100000001000000"),
 ]
 
 

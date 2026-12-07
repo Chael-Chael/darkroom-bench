@@ -1,5 +1,5 @@
 {
- "darktable": "release-5.6.2",
+ "darktable": "e577330ea364ca0e0f800f60f7cccb46dc435515",
  "modules": {
   "exposure": {
    "version": 7,
@@ -606,8 +606,8 @@
    ]
   },
   "sigmoid": {
-   "version": 3,
-   "size": 56,
+   "version": 4,
+   "size": 60,
    "fields": [
     {
      "name": "middle_grey_contrast",
@@ -748,12 +748,18 @@
        "value": 4
       }
      ]
+    },
+    {
+     "name": "white_target_from_output",
+     "type": "bool",
+     "offset": 56,
+     "default": true
     }
    ]
   },
   "agx": {
-   "version": 7,
-   "size": 144,
+   "version": 8,
+   "size": 152,
    "fields": [
     {
      "name": "look_lift",
@@ -1060,6 +1066,20 @@
      "type": "bool",
      "offset": 140,
      "default": false
+    },
+    {
+     "name": "target_white_from_output",
+     "type": "bool",
+     "offset": 144,
+     "default": true
+    },
+    {
+     "name": "hdr_purity",
+     "type": "float",
+     "offset": 148,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.5
     }
    ]
   },
