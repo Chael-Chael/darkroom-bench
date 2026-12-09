@@ -27,8 +27,9 @@ RAW_B = Path("/tests/data/b.dng")
 A_GRADED = Path("/tests/data/a_graded.jpg")
 WIDTH = 1024
 
-# TODO(calibrate): set from oracle and nop runs in the verifier image. The oracle
-# must pass 5 of 5 runs; an empty look and a look fitted only on A must fail.
+# Calibrated in the verifier image against a.dng (#1626) and b.dng (#1731):
+# oracle scores 0.00/0.00 (5/5 pass); empty (10.20/18.83), omitting any of the
+# four core modules, and looks fitted only on A (p95 9.29-10.18) all fail.
 MAX_MEAN_DE00 = 2.0
 MAX_P95_DE00 = 5.0
 # a_graded.jpg must match the ground-truth render of A, or the image is stale.

@@ -58,10 +58,10 @@ harbor run -p tasks/look-transfer -a claude-code -m anthropic/claude-opus-5-5
 ## Status
 
 - [x] `pack.py` matches darktable's own encoder byte for byte (`lib/darkroom/tests`).
-- [ ] Build the task images; check that `darktable-cli` from the AppImage runs headless.
-- [ ] Check that two renders of the same look are identical on CPU.
-- [ ] Add the RAW files for look-transfer (CC0 or CC BY, under 30 MB each).
-- [ ] Calibrate the ΔE00 thresholds: oracle 5/5, nop fails.
+- [x] Build the task images; check that `darktable-cli` from the AppImage runs headless.
+- [x] Check that two renders of the same look are identical on CPU.
+- [x] Add the RAW files for look-transfer (CC0 or CC BY, under 30 MB each).
+- [x] Calibrate the ΔE00 thresholds: oracle 5/5, nop fails.
 - [ ] Author writes `instruction.md` and the README explanations by hand.
 
 ## License
