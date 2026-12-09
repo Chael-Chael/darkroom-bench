@@ -24,3 +24,8 @@
 - **The AppImage is not self-contained**: on `python:3.12-slim-bookworm`, darktable-cli failed with `libX11.so.6: not found`. The AppImage expects X11, xcb, wayland, fontconfig/freetype/harfbuzz/fribidi, drm/gbm, asound, expat and libusb from the host. Both Dockerfiles install them with apt, unpinned (lint rule apt-pinning). To find every missing library at once, run `ldd` over every `.so` under `/opt/darktable/usr` with darktable's `LD_LIBRARY_PATH` and grep `not found`.
 - **`--version` proves little**: it does not load the pipeline. Check a real render; on CPU, two renders of the same look were byte-identical.
 - **Docker Desktop auto-update kills builds**: an update quit the engine mid-build (`failed to receive status: rpc error ... EOF`). Look for `POST /app/quit` in `%LOCALAPPDATA%\Docker\log\host\com.docker.backend.exe.log`. Turn off automatic updates before long builds or calibration runs.
+
+## 2026-12-09 Look-transfer fixtures and calibration
+
+- **Screen candidate RAWs with per-module ablation**: a dim monochrome scene (e.g. indoor beige shelf) can leave `colorequal` and `vignette` below the grading threshold, letting partial recipes pass. Verify that every core module in `gt_look.json` produces clear ΔE00 separation on both A and B, and that an A-only overfit fails on B.
+- **PR changelog lint rule**: changing task files triggers `terminal-bench/task-changelog`, which requires a PR link and bumped `X.Y.Z` version under `## Change Log` in the task README.

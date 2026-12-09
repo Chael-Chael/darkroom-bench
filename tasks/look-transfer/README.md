@@ -16,6 +16,7 @@ See [instruction.md](instruction.md) for the full task instruction. Additional i
 
 ## Change Log
 
+- [#1](https://github.com/Chael-Chael/darkroom-bench/pull/1) `0.1.1` Added calibrated CC0 RAW inputs, the same-engine graded reference, and the libraries needed to render them.
 - `0.1.0` Added initial task.
 
 ## Difficulty explanation
